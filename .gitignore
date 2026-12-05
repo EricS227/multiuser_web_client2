@@ -1,0 +1,10 @@
+.env
+*.env
+.env.*
+!.env.example
+!.env.*.example
+secret.env
+*.db
+*.sqlite
+*.pid
+.claude/settings.local.json
